@@ -1,18 +1,27 @@
-# v1.3.18 June 8, 2014
+# 2026 December 22
 # https://github.com/bevry/base
+
 root = true
 
 [*]
 end_of_line = lf
 charset = utf-8
-trim_trailing_whitespace = false
-insert_final_newline = false
+trim_trailing_whitespace = true
+insert_final_newline = true
 indent_style = tab
 
-[*.json]
-indent_style = space
-indent_size = 2
+[{*.mk,*.py}]
+indent_style = tab
+indent_size = 4
 
-[*.yml]
+[*.md]
+indent_style = space
+indent_size = 4
+
+[*.ps1]
+indent_style = space
+indent_size = 4
+
+[{*.json,*.lsrules,*.yaml,*.yml,*.bowerrc,*.babelrc,*.code-workspace}]
 indent_style = space
 indent_size = 2
